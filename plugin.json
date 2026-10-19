@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nitrosend",
+  "version": "0.1.0",
+  "description": "Prepare and review email campaigns, flows, contacts and transactional messages in Nitrosend through its hosted OAuth MCP server.",
+  "author": {
+    "name": "Nitrosend",
+    "email": "contact@nitrosend.com",
+    "url": "https://nitrosend.com"
+  },
+  "repository": "https://github.com/nitrosend/copilot",
+  "homepage": "https://nitrosend.com",
+  "license": "MIT",
+  "keywords": ["nitrosend", "email-marketing", "campaigns", "automation", "transactional-email", "mcp", "oauth"]
+}
