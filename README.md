@@ -6,7 +6,30 @@ Prepare and review email campaigns, automation flows, contacts and transactional
 
 ## Install
 
-This public Agent Plugin is prepared for [Awesome Copilot external-plugin review](https://github.com/github/awesome-copilot). Its [GitHub source](https://github.com/nitrosend/copilot) contains the manifest, MCP connection and skill; a reviewed marketplace card is a separate pending step.
+Listed in [awesome-copilot](https://github.com/github/awesome-copilot), the default plugin marketplace for GitHub Copilot in VS Code, Copilot CLI and the Copilot app.
+
+**Copilot CLI**
+
+```sh
+copilot plugin install nitrosend@awesome-copilot
+```
+
+**VS Code:** open the agent plugins view, search `nitrosend`, then install.
+
+**Manual MCP setup:** if you only want the MCP server, add this to `.vscode/mcp.json`. VS Code asks you to authenticate the first time Copilot calls a Nitrosend tool.
+
+```json
+{
+  "servers": {
+    "nitrosend": {
+      "type": "http",
+      "url": "https://api.nitrosend.com/mcp"
+    }
+  }
+}
+```
+
+Nitrosend is also in the GitHub MCP registry: search `@mcp nitrosend` in the VS Code Extensions view. Full walkthrough: [nitrosend.com/integrations/github-copilot](https://nitrosend.com/integrations/github-copilot) and the [VS Code (Copilot) docs](https://docs.nitrosend.com/integrations/vscode).
 
 The plugin connects to `https://api.nitrosend.com/mcp` by browser OAuth. Choose the intended Nitrosend login, then ask for account status to confirm the selected account and brand before preparing work. It stores no API key, sender credential or customer data in this repository.
 
