@@ -6,9 +6,9 @@ Prepare and review email campaigns, automation flows, contacts and transactional
 
 ## Install
 
-Listed in [awesome-copilot](https://github.com/github/awesome-copilot), the default plugin marketplace for GitHub Copilot in VS Code, Copilot CLI and the Copilot app.
+Nitrosend is listed in [awesome-copilot](https://github.com/github/awesome-copilot), the default plugin marketplace for GitHub Copilot in VS Code, Copilot CLI and the GitHub Copilot app. The plugin installs the Nitrosend MCP server and the `nitrosend-email` skill.
 
-**Copilot CLI**
+**Copilot CLI:**
 
 ```sh
 copilot plugin install nitrosend@awesome-copilot
@@ -16,7 +16,7 @@ copilot plugin install nitrosend@awesome-copilot
 
 **VS Code:** open the agent plugins view, search `nitrosend`, then install.
 
-**Manual MCP setup:** if you only want the MCP server, add this to `.vscode/mcp.json`. VS Code asks you to authenticate the first time Copilot calls a Nitrosend tool.
+**MCP server only:** Nitrosend is also in the [GitHub MCP registry](https://github.com/mcp/com.nitrosend/nitrosend). Search `@mcp nitrosend` in the VS Code Extensions view and install. To set it up by hand, add this server to `.vscode/mcp.json` (keep any servers already in the file):
 
 ```json
 {
@@ -29,9 +29,9 @@ copilot plugin install nitrosend@awesome-copilot
 }
 ```
 
-Nitrosend is also in the GitHub MCP registry: search `@mcp nitrosend` in the VS Code Extensions view. Full walkthrough: [nitrosend.com/integrations/github-copilot](https://nitrosend.com/integrations/github-copilot) and the [VS Code (Copilot) docs](https://docs.nitrosend.com/integrations/vscode).
+Every route connects to `https://api.nitrosend.com/mcp` and signs in with browser OAuth: VS Code or Copilot CLI asks you to authenticate when it first connects to the server. No API key is needed. Choose the intended Nitrosend login, then ask for account status to confirm the selected account and brand before preparing work. This repository stores no API key, sender credential or customer data.
 
-The plugin connects to `https://api.nitrosend.com/mcp` by browser OAuth. Choose the intended Nitrosend login, then ask for account status to confirm the selected account and brand before preparing work. It stores no API key, sender credential or customer data in this repository.
+Full walkthrough: [nitrosend.com/integrations/github-copilot](https://nitrosend.com/integrations/github-copilot) and the [VS Code (Copilot) docs](https://docs.nitrosend.com/integrations/vscode).
 
 Nitrosend's [MCP guide](https://docs.nitrosend.com/mcp) covers setup and authentication. [Privacy](https://nitrosend.com/privacy), [terms](https://nitrosend.com/terms) and [contact by email](mailto:contact@nitrosend.com) are available for review. The production MCP tool list and schemas are authoritative; features may differ by account, brand and permissions. Preparing or testing a message does not send it live. Confirm the exact sender, audience and content before a live send or contact import, then read back the provider state.
 
